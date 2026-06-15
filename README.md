@@ -78,7 +78,3 @@ Once the server is running, visit the interactive docs:
 -   `models.py`: Pydantic models for request/response validation.
 -   `problem.md`: Detailed problem statement and requirements.
 -   `plan.md`: Technical implementation strategy.
-
-## 📝 License
-
-This project is open-source and available under the MIT License.
