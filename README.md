@@ -53,7 +53,8 @@ A high-performance, thread-safe, in-memory cache application built with **Python
 ### Running with Docker
 
 ```bash
-docker-compose up --build
+docker build -t cache-app .
+docker run -d -p 8000:8000 cache-app
 ```
 
 ## 📖 API Documentation
